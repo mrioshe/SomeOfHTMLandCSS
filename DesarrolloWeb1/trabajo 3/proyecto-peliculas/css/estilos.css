@@ -1,0 +1,265 @@
+/* ---------- Variables de color y fuente ---------- */
+:root {
+  --fondo: #12121a;
+  --fondo-tarjeta: #1c1c28;
+  --acento: #e8b54d;
+  --texto: #f1f1f4;
+  --texto-suave: #a6a6b3;
+  --borde: #2c2c3a;
+  --fuente-titulo: "Bebas Neue", sans-serif;
+  --fuente-texto: "Inter", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--fondo);
+  color: var(--texto);
+  font-family: var(--fuente-texto);
+}
+
+/* ---------- Navbar ---------- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  border-bottom: 1px solid var(--borde);
+}
+
+.navbar h1 {
+  font-family: var(--fuente-titulo);
+  font-size: 2.2rem;
+  letter-spacing: 2px;
+  color: var(--acento);
+  margin: 0;
+}
+
+.navbar button {
+  background-color: var(--acento);
+  color: #12121a;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.navbar button:hover {
+  filter: brightness(1.1);
+}
+
+/* ---------- Contenedor general ---------- */
+.contenedor {
+  padding: 30px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ---------- Filtros ---------- */
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.filtros input {
+  background-color: var(--fondo-tarjeta);
+  border: 1px solid var(--borde);
+  color: var(--texto);
+  padding: 10px 12px;
+  border-radius: 6px;
+  flex: 1;
+  min-width: 180px;
+}
+
+.filtros button {
+  background-color: var(--acento);
+  color: #12121a;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.filtros .btn-secundario {
+  background-color: transparent;
+  border: 1px solid var(--acento);
+  color: var(--acento);
+}
+
+/* ---------- Grid de películas ---------- */
+.grid-peliculas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.mensaje-carga,
+.mensaje-vacio {
+  color: var(--texto-suave);
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 40px 0;
+}
+
+/* ---------- Tarjeta de película ---------- */
+.tarjeta {
+  background-color: var(--fondo-tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.15s ease;
+}
+
+.tarjeta:hover {
+  transform: translateY(-4px);
+}
+
+.tarjeta img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  background-color: #000;
+}
+
+.tarjeta-info {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex-grow: 1;
+}
+
+.tarjeta-info h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.tarjeta-generos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.badge {
+  background-color: var(--borde);
+  color: var(--texto-suave);
+  font-size: 0.75rem;
+  padding: 3px 8px;
+  border-radius: 20px;
+}
+
+.tarjeta-estrellas {
+  color: var(--acento);
+  font-weight: 600;
+}
+
+.tarjeta-descripcion {
+  font-size: 0.85rem;
+  color: var(--texto-suave);
+  flex-grow: 1;
+}
+
+.tarjeta-acciones {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.tarjeta-acciones button {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-editar {
+  background-color: #3a3a4d;
+  color: var(--texto);
+}
+
+.btn-eliminar {
+  background-color: #7a2f2f;
+  color: var(--texto);
+}
+
+/* ---------- Modal (crear / editar) ---------- */
+.modal-fondo {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.modal-caja {
+  background-color: var(--fondo-tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  padding: 24px;
+  width: 100%;
+  max-width: 420px;
+}
+
+.modal-caja h2 {
+  font-family: var(--fuente-titulo);
+  letter-spacing: 1px;
+  color: var(--acento);
+  margin-top: 0;
+}
+
+.modal-caja label {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--texto-suave);
+  margin-top: 12px;
+  margin-bottom: 4px;
+}
+
+.modal-caja input,
+.modal-caja textarea {
+  width: 100%;
+  background-color: var(--fondo);
+  border: 1px solid var(--borde);
+  color: var(--texto);
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+
+.modal-botones {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.modal-botones button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-guardar {
+  background-color: var(--acento);
+  color: #12121a;
+}
+
+.btn-cancelar {
+  background-color: transparent;
+  border: 1px solid var(--borde);
+  color: var(--texto-suave);
+}

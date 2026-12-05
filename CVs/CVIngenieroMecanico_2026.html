@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mauricio Ríos Hernández — Ingeniero Mecánico — CV</title>
+  <style>
+    :root{
+      --accent:#0b6bd6;
+      --muted:#666;
+      --bg:#f7f8fb;
+      --card:#ffffff;
+      --maxw:900px;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    body{
+      background:var(--bg);
+      color:#111;
+      line-height:1.45;
+      padding:0;
+      display:flex;
+      justify-content:center;
+    }
+    .container{
+      max-width:var(--maxw);
+      width:100%;
+      background:var(--card);
+      box-shadow:none;
+      border-radius:0;
+      overflow:hidden;
+      display:grid;
+      grid-template-columns: 280px 1fr;
+    }
+    header{
+      grid-column:1 / -1;
+      display:flex;
+      gap:18px;
+      padding:28px;
+      align-items:center;
+      border-bottom:1px solid #eee;
+    }
+    .photo{
+      width:96px;height:96px;border-radius:8px;background:#e9eef8;
+      display:flex;align-items:center;justify-content:center;font-size:12px;color:var(--muted);
+      overflow:hidden;
+    }
+    .photo img{width:100%;height:100%;object-fit:cover;display:block;}
+    .title h1{margin:0;font-size:22px;}
+    .title p{margin:4px 0 0;color:var(--muted);font-size:14px;}
+    .left{
+      padding:22px;
+      border-right:1px solid #f0f0f0;
+      background:linear-gradient(180deg, rgba(11,107,214,0.03), transparent);
+    }
+    .right{padding:22px;}
+    .section{margin-bottom:18px;}
+    .section h3{margin:0 0 10px;font-size:13px;color:var(--accent);letter-spacing:0.6px;}
+    .contact p, .small{font-size:14px;color:var(--muted);margin:6px 0;}
+    ul{margin:6px 0 12px 18px;}
+    .skill-list{display:flex;flex-wrap:wrap;gap:8px;}
+    .skill{background:#eef6ff;padding:6px 10px;border-radius:999px;font-size:13px;color:#033a66;}
+    .experience-item{margin-bottom:12px;}
+    .meta{font-size:13px;color:var(--muted);}
+    footer{padding:18px;border-top:1px solid #eee;font-size:13px;color:var(--muted);text-align:center;}
+    a{color:var(--accent);text-decoration:none;}
+    @media (max-width:800px){
+      .container{grid-template-columns:1fr; padding:0;}
+      .left{border-right:none;border-bottom:1px solid #f0f0f0;}
+    }
+
+    @media print{
+      @page{size:A4;margin:10mm;}
+      body{background:#fff;padding:0;}
+      .container{max-width:none;box-shadow:none;border-radius:0;}
+      a{color:inherit;text-decoration:none;}
+      .section{margin-bottom:13px;}
+      .experience-item{margin-bottom:9px;}
+      ul{margin-top:4px;margin-bottom:8px;}
+      .skill-list{gap:5px;}
+      .skill{padding:4px 7px;font-size:11.5px;}
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main">
+    <header>
+      <div class="photo" aria-hidden="true">
+        <img src="CVphoto.png" alt="Mauricio Ríos Hernández">
+      </div>
+      <div class="title">
+        <h1>Mauricio Ríos Hernández</h1>
+        <p><b>Ingeniero Mecánico</b> • Diseño Mecánico • Integridad y Confiabilidad • Proyectos Industriales</p>
+        <p class="meta">Diseño de equipos y componentes • Planos de fabricación • FEA • Mantenimiento • Metalmecánica</p>
+      </div>
+    </header>
+
+    <aside class="left" aria-label="Contacto, competencias y formación">
+      <section class="section contact">
+        <h3>Contacto</h3>
+        <p class="small"><b>Email:</b> <a href="mailto:mrioshe17@outlook.com">mrioshe17@outlook.com</a></p>
+        <p class="small"><b>Teléfono:</b> +57 312 6497849</p>
+        <p class="small"><b>Ubicación:</b> Antioquia, Colombia</p>
+        <p class="small"><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/mrioshe17/" target="_blank" rel="noopener">linkedin.com/in/mrioshe17</a></p>
+        <p class="small"><b>GrabCAD:</b> <a href="https://grabcad.com/mauricio.rios.hernandez-5" target="_blank" rel="noopener">grabcad.com/mauricioRios</a></p>
+      </section>
+
+      <section class="section">
+        <h3>Competencias técnicas</h3>
+        <div class="skill-list">
+          <span class="skill"><b>Diseño CAD:</b> Inventor · AutoCAD · SolidWorks</span>
+          <span class="skill"><b>Simulación:</b> ANSYS · Elementos finitos</span>
+          <span class="skill"><b>Dibujo técnico:</b> Planos de piezas · Fabricación · Layouts</span>
+          <span class="skill"><b>Ingeniería mecánica:</b> Transmisión de potencia · Diseño de maquinaria · Prototipado</span>
+          <span class="skill"><b>Mantenimiento:</b> Preventivo · Predictivo · Correctivo · Confiabilidad</span>
+          <span class="skill"><b>Manufactura:</b> Mecanizado · Fabricación de componentes</span>
+          <span class="skill"><b>Automatización:</b> Integración de sistemas · PLC · ESP32 · STM32</span>
+        </div>
+      </section>
+
+      <section class="section">
+        <h3>Idiomas y movilidad</h3>
+        <p class="small"><strong>Español:</strong> Nativo</p>
+        <p class="small"><strong>Inglés:</strong> B2 (intermedio)</p>
+        <p class="small"><strong>Licencias:</strong> A2 & B1 · Vehículo propio · Disponibilidad total</p>
+      </section>
+
+      <section class="section">
+        <h3>Formación</h3>
+        <div class="experience-item">
+          <strong>Ingeniería Mecánica</strong>
+          <div class="meta">Universidad de Antioquia · Feb 2017 – Sep 2024</div>
+        </div>
+        <div class="experience-item">
+          <strong>Ingeniería Física — En curso</strong>
+          <div class="meta">Universidad Nacional de Colombia · Ago 2020 – Presente</div>
+        </div>
+        <div class="experience-item">
+          <strong>Técnico — Programación de Software</strong>
+          <div class="meta">SENA · Ene 2015 – Nov 2016</div>
+        </div>
+      </section>
+    </aside>
+
+    <main class="right">
+      <section class="section">
+        <h3>Perfil profesional</h3>
+        <p style="text-align:justify;">
+          Ingeniero Mecánico con experiencia en diseño y desarrollo de maquinaria y componentes mecánicos para entornos industriales, elaboración de planos de fabricación y layouts, modelado CAD y simulación por elementos finitos. Experiencia en proyectos industriales y actividades de mantenimiento, incluyendo planeación, coordinación de personal, seguimiento técnico y comisionamiento de maquinaria. Con conocimientos en transmisión de potencia, manufactura, mecanizado y diseño de soluciones técnicas orientadas a la disponibilidad y confiabilidad de equipos.
+        </p>
+      </section>
+
+      <section class="section">
+        <h3>Experiencia profesional</h3>
+
+        <div class="experience-item">
+          <strong>Ingeniero Residente y Jefe de Proyectos Mecánicos</strong>
+          <div class="meta">Proymant Proyectos y Mantenimientos S.A.S. · Ago 2024 – Presente</div>
+          <ul>
+            <li>Coordino personal para la ejecución de actividades de mantenimiento preventivo y correctivo y para la implementación de proyectos de ingeniería en planta industrial.</li>
+            <li>Lidero proyectos de ingeniería, incluyendo coordinación de personal, seguimiento técnico y comisionamiento de maquinaria.</li>
+            <li>Elaboro y gestiono documentación de dibujo técnico para planta de procesamiento de material cerámico: planos de piezas mecánicas, planos de fabricación y layouts.</li>
+            <li>Desarrollo soluciones de diseño mecánico relacionadas con transmisión de potencia y componentes de maquinaria.</li>
+            <li>Realizo simulaciones por elementos finitos para apoyar la evaluación y diseño de componentes mecánicos.</li>
+          </ul>
+        </div>
+
+        <div class="experience-item">
+          <strong>Practicante en Ingeniería Mecánica</strong>
+          <div class="meta">Crystal S.A.S. · Feb 2024 – Ago 2024</div>
+          <ul>
+            <li>Apoyé la programación de planes de mantenimiento y la gestión de recursos del departamento de mantenimiento.</li>
+            <li>Diseñé y prototipé una máquina semiautomática para plegado, pegado y plastiflechado de etiquetas.</li>
+            <li>Diseñé y construí una máquina de etiquetado y plastiflechado para paquetes de medias.</li>
+            <li>Diseñé una máquina marquilladora de tres cabezales y participé en el prototipado y pruebas de las máquinas desarrolladas.</li>
+          </ul>
+        </div>
+
+        <div class="experience-item">
+          <strong>Ingeniero de Proyectos — Independiente</strong>
+          <ul>
+            <li>Diseñé y construí mediante mecanizado un generador de ondas estacionarias para laboratorio de Física.</li>
+            <li>Desarrollé una grabadora CNC de diodo láser, integrando diseño mecánico, electrónica de control, firmware y conectividad inalámbrica.</li>
+            <li>Desarrollé un sensor capacitivo para medir y controlar el nivel de fluido en un tanque.</li>
+          </ul>
+        </div>
+
+        <div class="experience-item">
+          <strong>Tutor y Monitor de Laboratorio de Física de Electricidad y Magnetismo</strong>
+          <div class="meta">Universidad Nacional de Colombia · Feb 2023 – Nov 2023</div>
+          <ul>
+            <li>Realicé mantenimiento y reparación de equipos de laboratorio y apoyé el diseño de experimentos.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

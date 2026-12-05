@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Movies Explorer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+
+  <!-- El navbar lo crea JavaScript (js/componentes/barraNavegacion.js) -->
+  <div id="barraNavegacion"></div>
+
+  <main class="contenedor">
+
+    <section class="filtros">
+      <input type="text" id="inputGenero" placeholder="Filtrar por género (ej: Action)" />
+      <button id="btnBuscarGenero">Buscar por género</button>
+
+      <input type="number" id="inputAnio" placeholder="Filtrar por año (ej: 2019)" />
+      <button id="btnBuscarAnio">Buscar por año</button>
+
+      <button id="btnMostrarTodas" class="btn-secundario">Mostrar todas</button>
+    </section>
+
+    <!-- Aquí se insertan las tarjetas de películas -->
+    <section id="listaPeliculas" class="grid-peliculas">
+      <p class="mensaje-carga">Cargando películas...</p>
+    </section>
+
+  </main>
+
+  <!-- El modal (crear/editar) también lo crea JavaScript -->
+  <div id="modal"></div>
+
+  <script type="module" src="js/principal.js"></script>
+</body>
+</html>
